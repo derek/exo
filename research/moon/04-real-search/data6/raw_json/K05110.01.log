@@ -1,0 +1,6 @@
+K05110.01 ok 120 cases 361 s
+
+/app/scripts/moonfit3.py:144: RuntimeWarning: Mean of empty slice
+  if (~bm[np.abs(tt) <= H]).mean() < min_good_frac:
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)

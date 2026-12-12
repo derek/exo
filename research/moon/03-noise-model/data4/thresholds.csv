@@ -1,0 +1,235 @@
+rule,pool,sep_hill,method,r50,r90,n_stars
+pool,"paired: clean for old fit, new fit and screens",0.1,white_cat,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.1,red_cat,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.1,mask_cat,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.1,scr,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.1,mask_cat or scr,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.25,white_cat,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.25,red_cat,1.50,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.25,mask_cat,1.34,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.25,scr,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.25,mask_cat or scr,1.34,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.4,white_cat,1.42,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.4,red_cat,1.39,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.4,mask_cat,1.34,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.4,scr,>2.5,>2.5,15
+pool,"paired: clean for old fit, new fit and screens",0.4,mask_cat or scr,1.34,>2.5,15
+pool,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.1,red_cat,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.1,mask_cat,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.1,scr,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.1,mask_cat or scr,1.48,>2.5,14
+pool,"paired, without the 8 development stars",0.25,white_cat,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.25,red_cat,1.48,>2.5,14
+pool,"paired, without the 8 development stars",0.25,mask_cat,1.34,>2.5,14
+pool,"paired, without the 8 development stars",0.25,scr,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.25,mask_cat or scr,1.34,>2.5,14
+pool,"paired, without the 8 development stars",0.4,white_cat,1.43,>2.5,14
+pool,"paired, without the 8 development stars",0.4,red_cat,1.39,>2.5,14
+pool,"paired, without the 8 development stars",0.4,mask_cat,1.36,>2.5,14
+pool,"paired, without the 8 development stars",0.4,scr,>2.5,>2.5,14
+pool,"paired, without the 8 development stars",0.4,mask_cat or scr,1.36,>2.5,14
+pool,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,28
+pool,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,28
+pool,fits only: clean for all three fits,0.1,mask_cat,1.75,>2.5,28
+pool,fits only: clean for all three fits,0.25,white_cat,1.75,>2.5,28
+pool,fits only: clean for all three fits,0.25,red_cat,1.75,>2.5,28
+pool,fits only: clean for all three fits,0.25,mask_cat,1.31,>2.5,28
+pool,fits only: clean for all three fits,0.4,white_cat,1.40,>2.5,28
+pool,fits only: clean for all three fits,0.4,red_cat,1.37,>2.5,28
+pool,fits only: clean for all three fits,0.4,mask_cat,1.19,>2.5,28
+pool,17 multi-planet stars only: paired,0.1,white_cat,>1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.1,red_cat,>1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.1,mask_cat,1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.1,scr,>1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.1,mask_cat or scr,1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.25,white_cat,1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.25,red_cat,1.38,>1.75,4
+pool,17 multi-planet stars only: paired,0.25,mask_cat,1.11,1.65,4
+pool,17 multi-planet stars only: paired,0.25,scr,>1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.25,mask_cat or scr,1.11,1.65,4
+pool,17 multi-planet stars only: paired,0.4,white_cat,1.38,>1.75,4
+pool,17 multi-planet stars only: paired,0.4,red_cat,1.25,>1.75,4
+pool,17 multi-planet stars only: paired,0.4,mask_cat,1.07,1.45,4
+pool,17 multi-planet stars only: paired,0.4,scr,>1.75,>1.75,4
+pool,17 multi-planet stars only: paired,0.4,mask_cat or scr,1.07,1.45,4
+pool,30 single-planet stars only: paired,0.1,white_cat,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.1,red_cat,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.1,mask_cat,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.1,scr,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.1,mask_cat or scr,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.25,white_cat,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.25,red_cat,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.25,mask_cat,1.41,>2.5,11
+pool,30 single-planet stars only: paired,0.25,scr,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.25,mask_cat or scr,1.41,>2.5,11
+pool,30 single-planet stars only: paired,0.4,white_cat,1.47,>2.5,11
+pool,30 single-planet stars only: paired,0.4,red_cat,1.45,>2.5,11
+pool,30 single-planet stars only: paired,0.4,mask_cat,1.42,>2.5,11
+pool,30 single-planet stars only: paired,0.4,scr,>2.5,>2.5,11
+pool,30 single-planet stars only: paired,0.4,mask_cat or scr,1.42,>2.5,11
+pool,own clean stars,0.1,white_cat,>2.5,>2.5,39
+pool,own clean stars,0.25,white_cat,1.62,>2.5,39
+pool,own clean stars,0.4,white_cat,1.41,>2.5,39
+pool,own clean stars,0.1,red_cat,>2.5,>2.5,38
+pool,own clean stars,0.25,red_cat,1.51,>2.5,38
+pool,own clean stars,0.4,red_cat,1.37,>2.5,38
+pool,own clean stars,0.1,mask_cat,1.75,>2.5,28
+pool,own clean stars,0.25,mask_cat,1.31,>2.5,28
+pool,own clean stars,0.4,mask_cat,1.19,>2.5,28
+star,"paired: clean for old fit, new fit and screens",0.1,white_cat,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.1,red_cat,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.1,mask_cat,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.1,scr,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.1,mask_cat or scr,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.25,white_cat,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.25,red_cat,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.25,mask_cat,1.38,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.25,scr,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.25,mask_cat or scr,1.38,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.4,white_cat,1.50,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.4,red_cat,1.48,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.4,mask_cat,1.36,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.4,scr,>2.5,>2.5,14
+star,"paired: clean for old fit, new fit and screens",0.4,mask_cat or scr,1.35,>2.5,14
+star,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,red_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,mask_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,mask_cat or scr,1.50,>2.5,13
+star,"paired, without the 8 development stars",0.25,white_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,red_cat,1.50,>2.5,13
+star,"paired, without the 8 development stars",0.25,mask_cat,1.34,>2.5,13
+star,"paired, without the 8 development stars",0.25,scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,mask_cat or scr,1.34,>2.5,13
+star,"paired, without the 8 development stars",0.4,white_cat,1.43,>2.5,13
+star,"paired, without the 8 development stars",0.4,red_cat,1.50,>2.5,13
+star,"paired, without the 8 development stars",0.4,mask_cat,1.34,>2.5,13
+star,"paired, without the 8 development stars",0.4,scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.4,mask_cat or scr,1.34,>2.5,13
+star,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,26
+star,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,26
+star,fits only: clean for all three fits,0.1,mask_cat,>2.5,>2.5,26
+star,fits only: clean for all three fits,0.25,white_cat,1.63,>2.5,26
+star,fits only: clean for all three fits,0.25,red_cat,1.37,>2.5,26
+star,fits only: clean for all three fits,0.25,mask_cat,1.31,>2.5,26
+star,fits only: clean for all three fits,0.4,white_cat,1.40,>2.5,26
+star,fits only: clean for all three fits,0.4,red_cat,1.26,>2.5,26
+star,fits only: clean for all three fits,0.4,mask_cat,1.18,>2.5,26
+star,17 multi-planet stars only: paired,0.1,white_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.1,red_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.1,mask_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.1,scr,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.1,mask_cat or scr,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.25,white_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.25,red_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.25,mask_cat,1.38,>1.75,4
+star,17 multi-planet stars only: paired,0.25,scr,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.25,mask_cat or scr,1.38,>1.75,4
+star,17 multi-planet stars only: paired,0.4,white_cat,1.50,>1.75,4
+star,17 multi-planet stars only: paired,0.4,red_cat,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.4,mask_cat,1.25,>1.75,4
+star,17 multi-planet stars only: paired,0.4,scr,>1.75,>1.75,4
+star,17 multi-planet stars only: paired,0.4,mask_cat or scr,1.21,>1.75,4
+star,30 single-planet stars only: paired,0.1,white_cat,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.1,red_cat,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.1,mask_cat,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.1,scr,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.1,mask_cat or scr,1.50,>2.5,10
+star,30 single-planet stars only: paired,0.25,white_cat,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.25,red_cat,1.39,>2.5,10
+star,30 single-planet stars only: paired,0.25,mask_cat,1.39,>2.5,10
+star,30 single-planet stars only: paired,0.25,scr,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.25,mask_cat or scr,1.39,>2.5,10
+star,30 single-planet stars only: paired,0.4,white_cat,1.50,>2.5,10
+star,30 single-planet stars only: paired,0.4,red_cat,1.41,>2.5,10
+star,30 single-planet stars only: paired,0.4,mask_cat,1.41,>2.5,10
+star,30 single-planet stars only: paired,0.4,scr,>2.5,>2.5,10
+star,30 single-planet stars only: paired,0.4,mask_cat or scr,1.41,>2.5,10
+star,own clean stars,0.1,white_cat,>2.5,>2.5,38
+star,own clean stars,0.25,white_cat,1.58,>2.5,38
+star,own clean stars,0.4,white_cat,1.42,>2.5,38
+star,own clean stars,0.1,red_cat,>2.5,>2.5,31
+star,own clean stars,0.25,red_cat,1.44,>2.5,31
+star,own clean stars,0.4,red_cat,1.35,>2.5,31
+star,own clean stars,0.1,mask_cat,>2.5,>2.5,26
+star,own clean stars,0.25,mask_cat,1.31,>2.5,26
+star,own clean stars,0.4,mask_cat,1.18,>2.5,26
+pls,"paired: clean for old fit, new fit and screens",0.1,white_cat,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.1,red_cat,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.1,mask_cat,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.1,scr,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.1,mask_cat or scr,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.25,white_cat,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.25,red_cat,1.41,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.25,mask_cat,1.36,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.25,scr,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.25,mask_cat or scr,1.36,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.4,white_cat,1.50,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.4,red_cat,1.38,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.4,mask_cat,1.34,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.4,scr,>2.5,>2.5,16
+pls,"paired: clean for old fit, new fit and screens",0.4,mask_cat or scr,1.34,>2.5,16
+pls,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.1,red_cat,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.1,mask_cat,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.1,scr,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.1,mask_cat or scr,1.50,>2.5,15
+pls,"paired, without the 8 development stars",0.25,white_cat,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.25,red_cat,1.40,>2.5,15
+pls,"paired, without the 8 development stars",0.25,mask_cat,1.36,>2.5,15
+pls,"paired, without the 8 development stars",0.25,scr,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.25,mask_cat or scr,1.36,>2.5,15
+pls,"paired, without the 8 development stars",0.4,white_cat,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.4,red_cat,1.38,>2.5,15
+pls,"paired, without the 8 development stars",0.4,mask_cat,1.36,>2.5,15
+pls,"paired, without the 8 development stars",0.4,scr,>2.5,>2.5,15
+pls,"paired, without the 8 development stars",0.4,mask_cat or scr,1.36,>2.5,15
+pls,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,29
+pls,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,29
+pls,fits only: clean for all three fits,0.1,mask_cat,>2.5,>2.5,29
+pls,fits only: clean for all three fits,0.25,white_cat,1.69,>2.5,29
+pls,fits only: clean for all three fits,0.25,red_cat,1.37,>2.5,29
+pls,fits only: clean for all three fits,0.25,mask_cat,1.32,>2.5,29
+pls,fits only: clean for all three fits,0.4,white_cat,1.43,>2.5,29
+pls,fits only: clean for all three fits,0.4,red_cat,1.26,>2.5,29
+pls,fits only: clean for all three fits,0.4,mask_cat,1.19,>2.5,29
+pls,17 multi-planet stars only: paired,0.1,white_cat,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.1,red_cat,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.1,mask_cat,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.1,scr,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.1,mask_cat or scr,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.25,white_cat,1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.25,red_cat,1.35,>1.75,4
+pls,17 multi-planet stars only: paired,0.25,mask_cat,1.13,>1.75,4
+pls,17 multi-planet stars only: paired,0.25,scr,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.25,mask_cat or scr,1.13,>1.75,4
+pls,17 multi-planet stars only: paired,0.4,white_cat,1.39,>1.75,4
+pls,17 multi-planet stars only: paired,0.4,red_cat,1.21,1.49,4
+pls,17 multi-planet stars only: paired,0.4,mask_cat,1.11,1.48,4
+pls,17 multi-planet stars only: paired,0.4,scr,>1.75,>1.75,4
+pls,17 multi-planet stars only: paired,0.4,mask_cat or scr,1.11,1.48,4
+pls,30 single-planet stars only: paired,0.1,white_cat,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.1,red_cat,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.1,mask_cat,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.1,scr,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.1,mask_cat or scr,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.25,white_cat,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.25,red_cat,1.44,>2.5,12
+pls,30 single-planet stars only: paired,0.25,mask_cat,1.43,>2.5,12
+pls,30 single-planet stars only: paired,0.25,scr,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.25,mask_cat or scr,1.43,>2.5,12
+pls,30 single-planet stars only: paired,0.4,white_cat,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.4,red_cat,1.44,>2.5,12
+pls,30 single-planet stars only: paired,0.4,mask_cat,1.41,>2.5,12
+pls,30 single-planet stars only: paired,0.4,scr,>2.5,>2.5,12
+pls,30 single-planet stars only: paired,0.4,mask_cat or scr,1.41,>2.5,12
+pls,own clean stars,0.1,white_cat,>2.5,>2.5,38
+pls,own clean stars,0.25,white_cat,1.61,>2.5,38
+pls,own clean stars,0.4,white_cat,1.44,>2.5,38
+pls,own clean stars,0.1,red_cat,>2.5,>2.5,34
+pls,own clean stars,0.25,red_cat,1.40,>2.5,34
+pls,own clean stars,0.4,red_cat,1.26,>2.5,34
+pls,own clean stars,0.1,mask_cat,>2.5,>2.5,29
+pls,own clean stars,0.25,mask_cat,1.32,>2.5,29
+pls,own clean stars,0.4,mask_cat,1.19,>2.5,29

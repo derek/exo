@@ -1,0 +1,50 @@
+
+== single-planet stars (koi_count = 1): 30 stars
+white_cat cutoff 3.36 x the star's typical moon-free score; out-of-sample false alarms 46 of 3437 = 1.34% (1.0-1.8%); arm A fires on 2 of 30
+red_cat   cutoff 2.01 x the star's typical moon-free score; out-of-sample false alarms 41 of 3437 = 1.19% (0.9-1.6%); arm A fires on 7 of 30
+red_own   cutoff 3.57 x the star's typical moon-free score; out-of-sample false alarms 40 of 3437 = 1.16% (0.9-1.6%); arm A fires on 5 of 30
+  0.10 Hill, 23 stars clean for all three fits: half caught at old >2.5, noise model + catalogue shape 1.75, noise model + own shape >2.5 Earth radii
+  0.25 Hill, 23 stars clean for all three fits: half caught at old 1.49, noise model + catalogue shape 1.32, noise model + own shape 1.45 Earth radii
+     0.50 Re: old  0.0%  red_cat  5.8%  red_own  0.0% (0 of 138, 0-3%)  stars 23
+     0.75 Re: old  1.4%  red_cat 12.3%  red_own  2.2% (3 of 138, 1-6%)  stars 23
+     1.00 Re: old  5.1%  red_cat 21.7%  red_own  5.1% (7 of 138, 2-10%)  stars 23
+     1.25 Re: old 21.7%  red_cat 41.7%  red_own 25.8% (31 of 120, 19-34%)  stars 20
+     1.50 Re: old 51.5%  red_cat 71.2%  red_own 56.1% (37 of 66, 44-67%)  stars 11
+     1.75 Re: old 60.0%  red_cat 73.3%  red_own 63.3% (19 of 30, 46-78%)  stars 5
+     2.00 Re: old  8.3%  red_cat 16.7%  red_own  8.3% (1 of 12, 1-35%)  stars 2
+     2.50 Re: old  0.0%  red_cat 50.0%  red_own  0.0% (0 of 6, 0-39%)  stars 1
+     1-2 Re cases: caught by new only 14, old only 5, both 81, neither 266
+  0.40 Hill, 23 stars clean for all three fits: half caught at old 1.36, noise model + catalogue shape 1.25, noise model + own shape 1.36 Earth radii
+
+== multi-planet stars: 17 stars
+white_cat cutoff 12.62 x the star's typical moon-free score; out-of-sample false alarms 19 of 1891 = 1.00% (0.6-1.6%); arm A fires on 2 of 16
+red_cat   cutoff 32.58 x the star's typical moon-free score; out-of-sample false alarms 20 of 1891 = 1.06% (0.7-1.6%); arm A fires on 3 of 16
+red_own   cutoff 41.07 x the star's typical moon-free score; out-of-sample false alarms 22 of 1891 = 1.16% (0.8-1.8%); arm A fires on 3 of 16
+  0.10 Hill, 12 stars clean for all three fits: half caught at old >2, noise model + catalogue shape >2, noise model + own shape >2 Earth radii
+  0.25 Hill, 12 stars clean for all three fits: half caught at old 1.86, noise model + catalogue shape >2, noise model + own shape >2 Earth radii
+     0.50 Re: old  0.0%  red_cat  0.0%  red_own  0.0% (0 of 72, 0-5%)  stars 12
+     0.75 Re: old  0.0%  red_cat  0.0%  red_own  0.0% (0 of 72, 0-5%)  stars 12
+     1.00 Re: old  0.0%  red_cat  4.2%  red_own  2.8% (2 of 72, 1-10%)  stars 12
+     1.25 Re: old  0.0%  red_cat  9.3%  red_own  9.3% (5 of 54, 4-20%)  stars 9
+     1.50 Re: old  6.2%  red_cat 14.6%  red_own 14.6% (7 of 48, 7-27%)  stars 8
+     1.75 Re: old 45.8%  red_cat 29.2%  red_own 25.0% (6 of 24, 12-45%)  stars 4
+     2.00 Re: old 55.6%  red_cat 44.4%  red_own 38.9% (7 of 18, 20-61%)  stars 3
+     1-2 Re cases: caught by new only 14, old only 11, both 13, neither 178
+  0.40 Hill, 12 stars clean for all three fits: half caught at old 1.67, noise model + catalogue shape 1.70, noise model + own shape 1.71 Earth radii
+
+== all 47: 47 stars
+white_cat cutoff 4.92 x the star's typical moon-free score; out-of-sample false alarms 52 of 5328 = 0.98% (0.7-1.3%); arm A fires on 7 of 46
+red_cat   cutoff 9.66 x the star's typical moon-free score; out-of-sample false alarms 53 of 5328 = 0.99% (0.8-1.3%); arm A fires on 8 of 46
+red_own   cutoff 11.10 x the star's typical moon-free score; out-of-sample false alarms 55 of 5328 = 1.03% (0.8-1.3%); arm A fires on 8 of 46
+  0.10 Hill, 36 stars clean for all three fits: half caught at old >2.5, noise model + catalogue shape >2.5, noise model + own shape >2.5 Earth radii
+  0.25 Hill, 36 stars clean for all three fits: half caught at old 1.60, noise model + catalogue shape 1.49, noise model + own shape 1.62 Earth radii
+     0.50 Re: old  0.0%  red_cat  0.0%  red_own  0.0% (0 of 216, 0-2%)  stars 36
+     0.75 Re: old  0.0%  red_cat  2.3%  red_own  0.5% (1 of 216, 0-3%)  stars 36
+     1.00 Re: old  2.3%  red_cat  6.5%  red_own  5.6% (12 of 216, 3-9%)  stars 36
+     1.25 Re: old 15.6%  red_cat 15.0%  red_own 13.3% (24 of 180, 9-19%)  stars 30
+     1.50 Re: old 39.5%  red_cat 50.9%  red_own 43.9% (50 of 114, 35-53%)  stars 19
+     1.75 Re: old 66.7%  red_cat 66.7%  red_own 56.7% (34 of 60, 44-68%)  stars 10
+     2.00 Re: old 53.3%  red_cat 50.0%  red_own 43.3% (13 of 30, 27-61%)  stars 5
+     2.50 Re: old  0.0%  red_cat  0.0%  red_own  0.0% (0 of 6, 0-39%)  stars 1
+     1-2 Re cases: caught by new only 35, old only 36, both 98, neither 431
+  0.40 Hill, 36 stars clean for all three fits: half caught at old 1.39, noise model + catalogue shape 1.36, noise model + own shape 1.44 Earth radii

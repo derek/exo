@@ -1,0 +1,6 @@
+7febe1051dc51aaa7b07b1e77d65c35054a48da23e3df98a83c8fce58412bb7d  PLAN5.md
+b701cdc65386573db4cffe8fe613dd5426c5f8ed721fd3fa723a9bdaba053736  stage/scripts/s10_planted.py
+6245e61a6325d1ac495c1c16c90e2b9ec76ef97a708e65c496b83980c3ea7ff1  stage/scripts/s04_masked.py
+b6d591d512b7264a6bbed221973dfc0bbe7825f8adcad4d0e034652d99abff62  modal/planted_app.py
+90bf67f2b5ee6c1cb02d268bdaf8f5f29973f25de67fea733ab2b0ca1593cd3a  stars_measured74.txt
+frozen before the run: 2026-12-12 05:17:01 UTC; one-star smoke test only (K01353.01)

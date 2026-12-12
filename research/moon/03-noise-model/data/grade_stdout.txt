@@ -1,0 +1,258 @@
+stars read 47; cases 9881 (A 47, nulls 5640, moons 4194)
+
+OUT-OF-SAMPLE (four-fold) FALSE ALARMS ON UPSIDE-DOWN NULLS
+   method rule  false_alarms    n  pct   lo   hi  cut_all  worst_star_fa  stars_with_fa
+white_cat pool            52 5328 0.98 0.75 1.28     4.92             19             13
+white_cat star           119 5328 2.23 1.87 2.67 per star              7             46
+white_cat  pls            64 5328 1.20 0.94 1.53     2.56              8             20
+  red_cat pool            53 5328 0.99 0.76 1.30     9.66             16              8
+  red_cat star           141 5328 2.65 2.25 3.11 per star              9             46
+  red_cat  pls            77 5328 1.45 1.16 1.80     3.39             13             16
+  red_own pool            55 5328 1.03 0.79 1.34     11.1             17              9
+  red_own star           141 5328 2.65 2.25 3.11 per star              8             46
+  red_own  pls            84 5328 1.58 1.28 1.95      3.7             13             16
+
+MOON-FREE SCORE (median over stars of the per-star median upside-down chi-squared gain; quartiles):
+  white_cat 28.2 (15.9-72.3)
+  red_cat   11.8 (9.7-13.8)
+  red_own   11.6 (9.8-13.4)
+  red_cat planet-only chi-squared per point: median 1.00, stars within 0.85-1.25: 43 of 47; outside: K00119.02 1.82, K00372.01 0.27, K02610.02 1.43, K02758.01 0.68
+  red_own planet-only chi-squared per point: median 1.00, stars within 0.85-1.25: 43 of 47; outside: K00119.02 1.83, K00372.01 0.29, K02610.02 1.44, K02758.01 0.69
+
+ARM A (real star, nothing planted): stars that fire (confounded)
+  pool  white_cat  7 of 46 measured: K00075.01, K00139.01, K01271.01, K01574.01, K01574.02, K01783.02, K03791.02
+  pool  red_cat    8 of 46 measured: K00075.01, K00139.01, K00351.02, K00372.01, K01271.01, K01783.02, K03683.01, K03791.02
+  pool  red_own    8 of 46 measured: K00075.01, K00139.01, K00351.02, K00372.01, K01271.01, K01783.02, K03683.01, K03791.02
+  star  white_cat  8 of 46 measured: K00075.01, K00139.01, K01271.01, K01574.01, K01574.02, K01783.02, K03791.02, K04367.01
+  star  red_cat   15 of 46 measured: K00075.01, K00089.02, K00108.02, K00139.01, K00351.02, K00372.01, K01271.01, K01574.01, K03678.01, K03680.01, K03681.01, K03683.01, K04367.01, K05846.01, K07735.01
+  star  red_own   15 of 46 measured: K00075.01, K00089.02, K00108.02, K00139.01, K00351.02, K00372.01, K01271.01, K01439.01, K01574.01, K03678.01, K03680.01, K03681.01, K03683.01, K04367.01, K05846.01
+  pls   white_cat  8 of 46 measured: K00075.01, K00139.01, K01271.01, K01574.01, K01574.02, K01783.01, K01783.02, K03791.02
+  pls   red_cat   12 of 46 measured: K00075.01, K00108.02, K00139.01, K00351.02, K00372.01, K01271.01, K01574.01, K01574.02, K03678.01, K03681.01, K03683.01, K03791.02
+  pls   red_own   11 of 46 measured: K00075.01, K00089.02, K00108.02, K00139.01, K00351.02, K01271.01, K01574.01, K01574.02, K03678.01, K03683.01, K03791.02
+  screens (TTS-0307 rule) 11 of 36 measured: K00075.01, K00108.02, K00139.01, K01271.01, K01375.01, K01574.01, K01783.02, K02677.01, K03787.01, K03791.02, K04066.01
+
+STAR SETS (rule pool): paired 22, paired without development stars 19, clean for all three fits 36, own clean: {'white_cat': 39, 'red_cat': 38, 'red_own': 38}
+paired cases 1-2 Earth radii at 0.25 Hill: caught by new only 32, by old only 20, both 69, neither 245
+  mass ratio <0.3%   n   198  old fit   0.0%  new fit   0.0%  screens   0.0%  new or screens   0.0%
+  mass ratio 0.3-1%  n   414  old fit   0.0%  new fit   2.9%  screens   1.4%  new or screens   2.9%
+  mass ratio 1-3%    n   522  old fit   7.1%  new fit   8.6%  screens   5.2%  new or screens   9.4%
+  mass ratio 3-10%   n   774  old fit  26.5%  new fit  29.6%  screens  26.2%  new or screens  33.1%
+
+SIZE CAUGHT HALF THE TIME (r50) AND 90% (r90), Earth radii
+rule                                           pool  sep_hill         method  r50  r90  n_stars
+pool paired: clean for old fit, new fit and screens      0.10      white_cat 1.96 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.10        red_cat >2.5 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.10        red_own >2.5 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.10            scr 2.00 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.10 red_own or scr 2.00 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.25      white_cat 1.58 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.25        red_cat 1.45 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.25        red_own 1.47 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.25            scr 1.63 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.25 red_own or scr 1.45 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.40      white_cat 1.39 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.40        red_cat 1.37 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.40        red_own 1.39 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.40            scr 1.52 >2.5       22
+pool paired: clean for old fit, new fit and screens      0.40 red_own or scr 1.38 >2.5       22
+pool        paired, without the 8 development stars      0.10      white_cat >2.5 >2.5       19
+pool        paired, without the 8 development stars      0.10        red_cat >2.5 >2.5       19
+pool        paired, without the 8 development stars      0.10        red_own >2.5 >2.5       19
+pool        paired, without the 8 development stars      0.10            scr >2.5 >2.5       19
+pool        paired, without the 8 development stars      0.10 red_own or scr >2.5 >2.5       19
+pool        paired, without the 8 development stars      0.25      white_cat 1.57 >2.5       19
+pool        paired, without the 8 development stars      0.25        red_cat 1.43 >2.5       19
+pool        paired, without the 8 development stars      0.25        red_own 1.44 >2.5       19
+pool        paired, without the 8 development stars      0.25            scr 1.60 >2.5       19
+pool        paired, without the 8 development stars      0.25 red_own or scr 1.42 >2.5       19
+pool        paired, without the 8 development stars      0.40      white_cat 1.38 >2.5       19
+pool        paired, without the 8 development stars      0.40        red_cat 1.35 >2.5       19
+pool        paired, without the 8 development stars      0.40        red_own 1.38 >2.5       19
+pool        paired, without the 8 development stars      0.40            scr 1.54 >2.5       19
+pool        paired, without the 8 development stars      0.40 red_own or scr 1.37 >2.5       19
+pool            fits only: clean for all three fits      0.10      white_cat >2.5 >2.5       36
+pool            fits only: clean for all three fits      0.10        red_cat >2.5 >2.5       36
+pool            fits only: clean for all three fits      0.10        red_own >2.5 >2.5       36
+pool            fits only: clean for all three fits      0.25      white_cat 1.60 >2.5       36
+pool            fits only: clean for all three fits      0.25        red_cat 1.49 >2.5       36
+pool            fits only: clean for all three fits      0.25        red_own 1.62 >2.5       36
+pool            fits only: clean for all three fits      0.40      white_cat 1.39 >2.5       36
+pool            fits only: clean for all three fits      0.40        red_cat 1.36 >2.5       36
+pool            fits only: clean for all three fits      0.40        red_own 1.44 >2.5       36
+pool                                own clean stars      0.10      white_cat >2.5 >2.5       39
+pool                                own clean stars      0.25      white_cat 1.62 >2.5       39
+pool                                own clean stars      0.40      white_cat 1.41 >2.5       39
+pool                                own clean stars      0.10        red_cat >2.5 >2.5       38
+pool                                own clean stars      0.25        red_cat 1.51 >2.5       38
+pool                                own clean stars      0.40        red_cat 1.37 >2.5       38
+pool                                own clean stars      0.10        red_own >2.5 >2.5       38
+pool                                own clean stars      0.25        red_own 1.66 >2.5       38
+pool                                own clean stars      0.40        red_own 1.46 >2.5       38
+star paired: clean for old fit, new fit and screens      0.10      white_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.10        red_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.10        red_own >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.10            scr >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.10 red_own or scr >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.25      white_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.25        red_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.25        red_own >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.25            scr >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.25 red_own or scr >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.40      white_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.40        red_cat >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.40        red_own >2.5 >2.5       15
+star paired: clean for old fit, new fit and screens      0.40            scr 2.00 >2.5       15
+star paired: clean for old fit, new fit and screens      0.40 red_own or scr 2.00 >2.5       15
+star        paired, without the 8 development stars      0.10      white_cat >2.5 >2.5       13
+star        paired, without the 8 development stars      0.10        red_cat >2.5 >2.5       13
+star        paired, without the 8 development stars      0.10        red_own >2.5 >2.5       13
+star        paired, without the 8 development stars      0.10            scr >2.5 >2.5       13
+star        paired, without the 8 development stars      0.10 red_own or scr >2.5 >2.5       13
+star        paired, without the 8 development stars      0.25      white_cat >2.5 >2.5       13
+star        paired, without the 8 development stars      0.25        red_cat >2.5 >2.5       13
+star        paired, without the 8 development stars      0.25        red_own >2.5 >2.5       13
+star        paired, without the 8 development stars      0.25            scr >2.5 >2.5       13
+star        paired, without the 8 development stars      0.25 red_own or scr 1.75 >2.5       13
+star        paired, without the 8 development stars      0.40      white_cat 1.44 >2.5       13
+star        paired, without the 8 development stars      0.40        red_cat 1.75 >2.5       13
+star        paired, without the 8 development stars      0.40        red_own 1.75 >2.5       13
+star        paired, without the 8 development stars      0.40            scr 1.75 >2.5       13
+star        paired, without the 8 development stars      0.40 red_own or scr 1.75 >2.5       13
+star            fits only: clean for all three fits      0.10      white_cat >2.5 >2.5       27
+star            fits only: clean for all three fits      0.10        red_cat >2.5 >2.5       27
+star            fits only: clean for all three fits      0.10        red_own >2.5 >2.5       27
+star            fits only: clean for all three fits      0.25      white_cat 1.64 >2.5       27
+star            fits only: clean for all three fits      0.25        red_cat 1.45 >2.5       27
+star            fits only: clean for all three fits      0.25        red_own 1.48 >2.5       27
+star            fits only: clean for all three fits      0.40      white_cat 1.43 >2.5       27
+star            fits only: clean for all three fits      0.40        red_cat 1.33 >2.5       27
+star            fits only: clean for all three fits      0.40        red_own 1.39 >2.5       27
+star                                own clean stars      0.10      white_cat >2.5 >2.5       38
+star                                own clean stars      0.25      white_cat 1.58 >2.5       38
+star                                own clean stars      0.40      white_cat 1.42 >2.5       38
+star                                own clean stars      0.10        red_cat >2.5 >2.5       31
+star                                own clean stars      0.25        red_cat 1.44 >2.5       31
+star                                own clean stars      0.40        red_cat 1.35 >2.5       31
+star                                own clean stars      0.10        red_own >2.5 >2.5       31
+star                                own clean stars      0.25        red_own 1.50 >2.5       31
+star                                own clean stars      0.40        red_own 1.43 >2.5       31
+ pls paired: clean for old fit, new fit and screens      0.10      white_cat 1.94 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.10        red_cat 1.75 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.10        red_own 1.91 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.10            scr 1.91 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.10 red_own or scr 1.86 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.25      white_cat 1.81 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.25        red_cat 1.35 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.25        red_own 1.46 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.25            scr 1.93 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.25 red_own or scr 1.44 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.40      white_cat 1.50 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.40        red_cat 1.31 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.40        red_own 1.41 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.40            scr 1.84 >2.5       20
+ pls paired: clean for old fit, new fit and screens      0.40 red_own or scr 1.41 >2.5       20
+ pls        paired, without the 8 development stars      0.10      white_cat >2.5 >2.5       17
+ pls        paired, without the 8 development stars      0.10        red_cat 1.75 >2.5       17
+ pls        paired, without the 8 development stars      0.10        red_own >2.5 >2.5       17
+ pls        paired, without the 8 development stars      0.10            scr 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.10 red_own or scr 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.25      white_cat 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.25        red_cat 1.33 >2.5       17
+ pls        paired, without the 8 development stars      0.25        red_own 1.45 >2.5       17
+ pls        paired, without the 8 development stars      0.25            scr 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.25 red_own or scr 1.44 >2.5       17
+ pls        paired, without the 8 development stars      0.40      white_cat 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.40        red_cat 1.30 >2.5       17
+ pls        paired, without the 8 development stars      0.40        red_own 1.42 >2.5       17
+ pls        paired, without the 8 development stars      0.40            scr 2.00 >2.5       17
+ pls        paired, without the 8 development stars      0.40 red_own or scr 1.42 >2.5       17
+ pls            fits only: clean for all three fits      0.10      white_cat >2.5 >2.5       31
+ pls            fits only: clean for all three fits      0.10        red_cat >2.5 >2.5       31
+ pls            fits only: clean for all three fits      0.10        red_own >2.5 >2.5       31
+ pls            fits only: clean for all three fits      0.25      white_cat 1.62 >2.5       31
+ pls            fits only: clean for all three fits      0.25        red_cat 1.38 >2.5       31
+ pls            fits only: clean for all three fits      0.25        red_own 1.46 >2.5       31
+ pls            fits only: clean for all three fits      0.40      white_cat 1.43 >2.5       31
+ pls            fits only: clean for all three fits      0.40        red_cat 1.26 >2.5       31
+ pls            fits only: clean for all three fits      0.40        red_own 1.35 >2.5       31
+ pls                                own clean stars      0.10      white_cat >2.5 >2.5       38
+ pls                                own clean stars      0.25      white_cat 1.61 >2.5       38
+ pls                                own clean stars      0.40      white_cat 1.44 >2.5       38
+ pls                                own clean stars      0.10        red_cat >2.5 >2.5       34
+ pls                                own clean stars      0.25        red_cat 1.40 >2.5       34
+ pls                                own clean stars      0.40        red_cat 1.26 >2.5       34
+ pls                                own clean stars      0.10        red_own 1.90 >2.5       35
+ pls                                own clean stars      0.25        red_own 1.47 >2.5       35
+ pls                                own clean stars      0.40        red_own 1.36 >2.5       35
+
+rule pool, paired: clean for old fit, new fit and screens, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat    n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                          
+0.50       0.000    0.000           0.000  0.000      0.000  132       22       0.000       0.028
+0.75       0.015    0.008           0.008  0.008      0.000  132       22       0.001       0.042
+1.00       0.068    0.053           0.053  0.023      0.015  132       22       0.026       0.105
+1.25       0.196    0.186           0.216  0.147      0.176  102       17       0.123       0.273
+1.50       0.583    0.542           0.569  0.375      0.403   72       12       0.427       0.652
+1.75       0.694    0.667           0.694  0.611      0.694   36        6       0.503       0.798
+2.00       0.583    0.500           0.625  0.583      0.625   24        4       0.314       0.686
+2.50       0.000    0.000           0.000  0.000      0.000    6        1       0.000       0.390
+
+rule pool, paired, without the 8 development stars, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat    n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                          
+0.50       0.000    0.000           0.000  0.000      0.000  114       19       0.000       0.033
+0.75       0.018    0.009           0.009  0.009      0.000  114       19       0.002       0.048
+1.00       0.044    0.026           0.026  0.018      0.018  114       19       0.009       0.075
+1.25       0.167    0.155           0.190  0.119      0.179   84       14       0.093       0.247
+1.50       0.630    0.611           0.648  0.389      0.426   54        9       0.478       0.730
+1.75       0.667    0.667           0.708  0.667      0.708   24        4       0.467       0.820
+2.00       0.500    0.389           0.556  0.556      0.556   18        3       0.203       0.614
+2.50       0.000    0.000           0.000  0.000      0.000    6        1       0.000       0.390
+
+rule star, paired: clean for old fit, new fit and screens, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat   n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                         
+0.50       0.000    0.000           0.000  0.000      0.000  90       15       0.000       0.041
+0.75       0.000    0.000           0.000  0.000      0.000  90       15       0.000       0.041
+1.00       0.089    0.067           0.067  0.000      0.056  90       15       0.031       0.138
+1.25       0.182    0.182           0.182  0.076      0.227  66       11       0.107       0.291
+1.50       0.312    0.312           0.333  0.292      0.312  48        8       0.199       0.453
+1.75       0.333    0.333           0.389  0.333      0.222  18        3       0.163       0.563
+2.00       0.250    0.250           0.333  0.333      0.250  12        2       0.089       0.532
+2.50       0.167    0.000           0.000  0.000      0.000   6        1       0.000       0.390
+
+rule star, paired, without the 8 development stars, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat   n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                         
+0.50       0.000    0.000           0.000  0.000      0.000  78       13       0.000       0.047
+0.75       0.000    0.000           0.000  0.000      0.000  78       13       0.000       0.047
+1.00       0.103    0.077           0.077  0.000      0.064  78       13       0.036       0.158
+1.25       0.222    0.222           0.222  0.093      0.278  54        9       0.132       0.349
+1.50       0.417    0.417           0.417  0.361      0.417  36        6       0.271       0.578
+1.75       0.417    0.417           0.500  0.417      0.333  12        2       0.193       0.680
+2.00       0.250    0.250           0.333  0.333      0.250  12        2       0.089       0.532
+2.50       0.167    0.000           0.000  0.000      0.000   6        1       0.000       0.390
+
+rule pls, paired: clean for old fit, new fit and screens, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat    n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                          
+0.50       0.108    0.017           0.017  0.000      0.017  120       20       0.005       0.059
+0.75       0.125    0.050           0.050  0.000      0.000  120       20       0.023       0.105
+1.00       0.192    0.117           0.117  0.008      0.083  120       20       0.071       0.186
+1.25       0.396    0.344           0.344  0.104      0.208   96       16       0.256       0.443
+1.50       0.652    0.530           0.545  0.258      0.348   66       11       0.412       0.646
+1.75       0.767    0.533           0.533  0.367      0.467   30        5       0.361       0.698
+2.00       0.667    0.667           0.667  0.556      0.611   18        3       0.437       0.837
+2.50       0.000    0.000           0.000  0.000      0.000    6        1       0.000       0.390
+
+rule pls, paired, without the 8 development stars, 0.25 Hill: fraction caught (n cases, stars)
+         red_cat  red_own  red_own or scr    scr  white_cat    n  n_stars  red_own_lo  red_own_hi
+moon_re                                                                                          
+0.50       0.069    0.000           0.000  0.000      0.020  102       17       0.000       0.036
+0.75       0.088    0.020           0.020  0.000      0.000  102       17       0.005       0.069
+1.00       0.167    0.088           0.088  0.000      0.098  102       17       0.047       0.159
+1.25       0.410    0.321           0.321  0.064      0.231   78       13       0.227       0.430
+1.50       0.708    0.542           0.562  0.229      0.375   48        8       0.403       0.674
+1.75       0.667    0.278           0.278  0.278      0.333   18        3       0.125       0.509
+2.00       0.500    0.500           0.500  0.500      0.500   12        2       0.254       0.746
+2.50       0.000    0.000           0.000  0.000      0.000    6        1       0.000       0.390

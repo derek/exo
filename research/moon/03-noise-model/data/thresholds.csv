@@ -1,0 +1,145 @@
+rule,pool,sep_hill,method,r50,r90,n_stars
+pool,"paired: clean for old fit, new fit and screens",0.1,white_cat,1.96,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.1,red_cat,>2.5,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.1,red_own,>2.5,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.1,scr,2.00,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.1,red_own or scr,2.00,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.25,white_cat,1.58,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.25,red_cat,1.45,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.25,red_own,1.47,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.25,scr,1.63,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.25,red_own or scr,1.45,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.4,white_cat,1.39,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.4,red_cat,1.37,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.4,red_own,1.39,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.4,scr,1.52,>2.5,22
+pool,"paired: clean for old fit, new fit and screens",0.4,red_own or scr,1.38,>2.5,22
+pool,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,19
+pool,"paired, without the 8 development stars",0.1,red_cat,>2.5,>2.5,19
+pool,"paired, without the 8 development stars",0.1,red_own,>2.5,>2.5,19
+pool,"paired, without the 8 development stars",0.1,scr,>2.5,>2.5,19
+pool,"paired, without the 8 development stars",0.1,red_own or scr,>2.5,>2.5,19
+pool,"paired, without the 8 development stars",0.25,white_cat,1.57,>2.5,19
+pool,"paired, without the 8 development stars",0.25,red_cat,1.43,>2.5,19
+pool,"paired, without the 8 development stars",0.25,red_own,1.44,>2.5,19
+pool,"paired, without the 8 development stars",0.25,scr,1.60,>2.5,19
+pool,"paired, without the 8 development stars",0.25,red_own or scr,1.42,>2.5,19
+pool,"paired, without the 8 development stars",0.4,white_cat,1.38,>2.5,19
+pool,"paired, without the 8 development stars",0.4,red_cat,1.35,>2.5,19
+pool,"paired, without the 8 development stars",0.4,red_own,1.38,>2.5,19
+pool,"paired, without the 8 development stars",0.4,scr,1.54,>2.5,19
+pool,"paired, without the 8 development stars",0.4,red_own or scr,1.37,>2.5,19
+pool,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,36
+pool,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,36
+pool,fits only: clean for all three fits,0.1,red_own,>2.5,>2.5,36
+pool,fits only: clean for all three fits,0.25,white_cat,1.60,>2.5,36
+pool,fits only: clean for all three fits,0.25,red_cat,1.49,>2.5,36
+pool,fits only: clean for all three fits,0.25,red_own,1.62,>2.5,36
+pool,fits only: clean for all three fits,0.4,white_cat,1.39,>2.5,36
+pool,fits only: clean for all three fits,0.4,red_cat,1.36,>2.5,36
+pool,fits only: clean for all three fits,0.4,red_own,1.44,>2.5,36
+pool,own clean stars,0.1,white_cat,>2.5,>2.5,39
+pool,own clean stars,0.25,white_cat,1.62,>2.5,39
+pool,own clean stars,0.4,white_cat,1.41,>2.5,39
+pool,own clean stars,0.1,red_cat,>2.5,>2.5,38
+pool,own clean stars,0.25,red_cat,1.51,>2.5,38
+pool,own clean stars,0.4,red_cat,1.37,>2.5,38
+pool,own clean stars,0.1,red_own,>2.5,>2.5,38
+pool,own clean stars,0.25,red_own,1.66,>2.5,38
+pool,own clean stars,0.4,red_own,1.46,>2.5,38
+star,"paired: clean for old fit, new fit and screens",0.1,white_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.1,red_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.1,red_own,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.1,scr,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.1,red_own or scr,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.25,white_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.25,red_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.25,red_own,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.25,scr,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.25,red_own or scr,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.4,white_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.4,red_cat,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.4,red_own,>2.5,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.4,scr,2.00,>2.5,15
+star,"paired: clean for old fit, new fit and screens",0.4,red_own or scr,2.00,>2.5,15
+star,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,red_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,red_own,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.1,red_own or scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,white_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,red_cat,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,red_own,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,scr,>2.5,>2.5,13
+star,"paired, without the 8 development stars",0.25,red_own or scr,1.75,>2.5,13
+star,"paired, without the 8 development stars",0.4,white_cat,1.44,>2.5,13
+star,"paired, without the 8 development stars",0.4,red_cat,1.75,>2.5,13
+star,"paired, without the 8 development stars",0.4,red_own,1.75,>2.5,13
+star,"paired, without the 8 development stars",0.4,scr,1.75,>2.5,13
+star,"paired, without the 8 development stars",0.4,red_own or scr,1.75,>2.5,13
+star,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,27
+star,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,27
+star,fits only: clean for all three fits,0.1,red_own,>2.5,>2.5,27
+star,fits only: clean for all three fits,0.25,white_cat,1.64,>2.5,27
+star,fits only: clean for all three fits,0.25,red_cat,1.45,>2.5,27
+star,fits only: clean for all three fits,0.25,red_own,1.48,>2.5,27
+star,fits only: clean for all three fits,0.4,white_cat,1.43,>2.5,27
+star,fits only: clean for all three fits,0.4,red_cat,1.33,>2.5,27
+star,fits only: clean for all three fits,0.4,red_own,1.39,>2.5,27
+star,own clean stars,0.1,white_cat,>2.5,>2.5,38
+star,own clean stars,0.25,white_cat,1.58,>2.5,38
+star,own clean stars,0.4,white_cat,1.42,>2.5,38
+star,own clean stars,0.1,red_cat,>2.5,>2.5,31
+star,own clean stars,0.25,red_cat,1.44,>2.5,31
+star,own clean stars,0.4,red_cat,1.35,>2.5,31
+star,own clean stars,0.1,red_own,>2.5,>2.5,31
+star,own clean stars,0.25,red_own,1.50,>2.5,31
+star,own clean stars,0.4,red_own,1.43,>2.5,31
+pls,"paired: clean for old fit, new fit and screens",0.1,white_cat,1.94,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.1,red_cat,1.75,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.1,red_own,1.91,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.1,scr,1.91,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.1,red_own or scr,1.86,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.25,white_cat,1.81,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.25,red_cat,1.35,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.25,red_own,1.46,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.25,scr,1.93,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.25,red_own or scr,1.44,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.4,white_cat,1.50,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.4,red_cat,1.31,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.4,red_own,1.41,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.4,scr,1.84,>2.5,20
+pls,"paired: clean for old fit, new fit and screens",0.4,red_own or scr,1.41,>2.5,20
+pls,"paired, without the 8 development stars",0.1,white_cat,>2.5,>2.5,17
+pls,"paired, without the 8 development stars",0.1,red_cat,1.75,>2.5,17
+pls,"paired, without the 8 development stars",0.1,red_own,>2.5,>2.5,17
+pls,"paired, without the 8 development stars",0.1,scr,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.1,red_own or scr,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.25,white_cat,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.25,red_cat,1.33,>2.5,17
+pls,"paired, without the 8 development stars",0.25,red_own,1.45,>2.5,17
+pls,"paired, without the 8 development stars",0.25,scr,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.25,red_own or scr,1.44,>2.5,17
+pls,"paired, without the 8 development stars",0.4,white_cat,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.4,red_cat,1.30,>2.5,17
+pls,"paired, without the 8 development stars",0.4,red_own,1.42,>2.5,17
+pls,"paired, without the 8 development stars",0.4,scr,2.00,>2.5,17
+pls,"paired, without the 8 development stars",0.4,red_own or scr,1.42,>2.5,17
+pls,fits only: clean for all three fits,0.1,white_cat,>2.5,>2.5,31
+pls,fits only: clean for all three fits,0.1,red_cat,>2.5,>2.5,31
+pls,fits only: clean for all three fits,0.1,red_own,>2.5,>2.5,31
+pls,fits only: clean for all three fits,0.25,white_cat,1.62,>2.5,31
+pls,fits only: clean for all three fits,0.25,red_cat,1.38,>2.5,31
+pls,fits only: clean for all three fits,0.25,red_own,1.46,>2.5,31
+pls,fits only: clean for all three fits,0.4,white_cat,1.43,>2.5,31
+pls,fits only: clean for all three fits,0.4,red_cat,1.26,>2.5,31
+pls,fits only: clean for all three fits,0.4,red_own,1.35,>2.5,31
+pls,own clean stars,0.1,white_cat,>2.5,>2.5,38
+pls,own clean stars,0.25,white_cat,1.61,>2.5,38
+pls,own clean stars,0.4,white_cat,1.44,>2.5,38
+pls,own clean stars,0.1,red_cat,>2.5,>2.5,34
+pls,own clean stars,0.25,red_cat,1.40,>2.5,34
+pls,own clean stars,0.4,red_cat,1.26,>2.5,34
+pls,own clean stars,0.1,red_own,1.90,>2.5,35
+pls,own clean stars,0.25,red_own,1.47,>2.5,35
+pls,own clean stars,0.4,red_own,1.36,>2.5,35

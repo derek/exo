@@ -1,0 +1,5 @@
+c50c13f2be9847da11b897eb1832b7f1738a90ce88497d7608cb29d55e7a04df  /mnt/project-files/exomoons/noise-model/PLAN.md
+2cdb5c7c0beff47764af9a619471eaebb65df803999d9ee63929f5e7cff2fe5f  /mnt/project-files/exomoons/noise-model/scripts/fetch_direct.py
+ab08da26bf720a7aeb875faf2b9ac2f6c747d4b4efc2bddcadc1719b2c249d31  /mnt/project-files/exomoons/noise-model/scripts/moonfit2.py
+c18436305316603b527495d450098bd91ef1e3ba3851bfb2b6015c7697fd3c1b  /mnt/project-files/exomoons/noise-model/scripts/s01_star.py
+frozen and full run started 2026-12-10 15:47 UTC (7:47 AM Pacific)
