@@ -38,6 +38,7 @@ This folder holds everything from the exomoon work: code, plans, results, data t
 Moons above about 3% of the planet's mass are caught about 30% of the time at best. Nothing reaches a 90% catch for any moon these planets can physically hold.
 
 ## Folders
+- [STRATEGY.md](STRATEGY.md): the search strategy and plan (written 5 Dec 2026, with a status section updated 11 Dec): how a moon shows up, why earlier claims struggled, the rules.
 - [01-fake-moons](01-fake-moons/): the fake-moon generator, the three cheap screens, and the first simulated sensitivity tables (from the DIPLO toolkit).
 - [02-kepler-sensitivity](02-kepler-sensitivity/): the first two runs on real Kepler light curves (TTS-0306 and TTS-0307, from the transit-trials repository).
 - [03-noise-model](03-noise-model/): parts 3, 4 and 5: the slow-noise model, masking neighbour planets, and the real-star null.
