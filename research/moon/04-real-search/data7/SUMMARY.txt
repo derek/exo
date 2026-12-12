@@ -1,0 +1,30 @@
+
+== all measured stars (74 stars, 2736 valid planted cases; invalid 0)
+  0.75 Re:   3/592 =  0.5% (0-1%) on 74 stars
+  1.00 Re:  12/592 =  2.0% (1-4%) on 74 stars
+  1.25 Re:  32/464 =  6.9% (5-10%) on 58 stars
+  1.50 Re:  56/400 = 14.0% (11-18%) on 50 stars
+  1.75 Re:  90/328 = 27.4% (23-33%) on 41 stars
+  2.00 Re:  94/256 = 36.7% (31-43%) on 32 stars
+  2.50 Re:  34/104 = 32.7% (24-42%) on 13 stars
+  50 pct not reached up to 2.50 Re
+
+== noise <= 150 ppm (my measure) (51 stars, 1872 valid planted cases; invalid 0)
+  0.75 Re:   2/408 =  0.5% (0-2%) on 51 stars
+  1.00 Re:  10/408 =  2.5% (1-4%) on 51 stars
+  1.25 Re:  23/328 =  7.0% (5-10%) on 41 stars
+  1.50 Re:  45/280 = 16.1% (12-21%) on 35 stars
+  1.75 Re:  73/216 = 33.8% (28-40%) on 27 stars
+  2.00 Re:  72/168 = 42.9% (36-50%) on 21 stars
+  2.50 Re:  26/ 64 = 40.6% (29-53%) on 8 stars
+  50 pct not reached up to 2.50 Re
+
+== noise > 150 ppm (23 stars, 864 valid planted cases; invalid 0)
+  0.75 Re:   1/184 =  0.5% (0-3%) on 23 stars
+  1.00 Re:   2/184 =  1.1% (0-4%) on 23 stars
+  1.25 Re:   9/136 =  6.6% (4-12%) on 17 stars
+  1.50 Re:  11/120 =  9.2% (5-16%) on 15 stars
+  1.75 Re:  17/112 = 15.2% (10-23%) on 14 stars
+  2.00 Re:  22/ 88 = 25.0% (17-35%) on 11 stars
+  2.50 Re:   8/ 40 = 20.0% (10-35%) on 5 stars
+  50 pct not reached up to 2.50 Re

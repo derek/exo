@@ -1,0 +1,19 @@
+stars 77 measured 74 unmeasured 3
+fired 0 []
+null draws above 2.45x: 0.50% of 8381
+ratio quantiles {0.5: 0.88, 0.9: 1.51, 0.95: 1.62}
+noise<=150 51 fired 0
+noise>150 23 fired 0
+        kepoi  n_nulls  n_trans         A   null_med
+40  K02076.02      105        6       NaN  52.015734
+55  K04091.01       16        6  3.156800        NaN
+72  K08109.01        0        6  0.236969        NaN
+        kepoi       disp       P   noise  n_trans        A  A_inner  null_med  ratio  moon_re     q  neighbours
+13  K01070.02  CONFIRMED  107.72  151.02       12    17.11    11.06      7.87   2.18     2.37  0.00           2
+34  K01772.01  CANDIDATE  120.00  176.33       13  1851.79  1851.79    861.24   2.15     7.45  0.00           0
+74  K08193.01  CANDIDATE  367.95  152.74        4    16.15    10.18      9.26   1.74     1.86  0.04           0
+31  K01582.01  CANDIDATE  186.44  106.66        8   761.88   756.73    468.17   1.63     1.49  0.07           0
+23  K01423.01  CONFIRMED  124.42  176.95       12    14.65    10.56      9.08   1.61     3.61  0.05           0
+58  K04717.01  CANDIDATE  216.46  185.07        7    11.41     8.83      7.12   1.60     1.80  0.07           0
+52  K03801.01  CANDIDATE  288.31  183.85        5    20.40    20.40     12.84   1.59     3.37  0.01           0
+48  K02750.01  CANDIDATE  174.64  229.79        8    15.82    15.38     10.28   1.54     4.28  0.05           0

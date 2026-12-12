@@ -1,0 +1,44 @@
+{
+ "sample": "exomoon-noise-model-kepler-47",
+ "model": "claude-fable-5-2",
+ "utc": "2026-12-10T17:53:59Z",
+ "run_started_utc": "2026-12-10T15:47:16Z",
+ "run_finished_utc": "2026-12-10T17:52Z",
+ "machine": "cloud thread machine, 4 cores",
+ "diplo_release": "0.20.1 (PyPI wheel; transit.moons generator only; light curves fetched by scripts/fetch_direct.py)",
+ "transit_trials_checkout": "f90fc22 (searches/TTS-0306 and TTS-0307 scripts and stored results, read only)",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "2.3.3",
+  "batman": "2.5.3"
+ },
+ "command": [
+  "fetch_direct.py lightcurves/",
+  "s01_star.py <kepoi> full 307 red_own,red_cat (47 stars, 4 at a time)",
+  "s02_grade.py full TTS-0307-raw data/",
+  "s03_explore.py data/ koi_inputs.csv"
+ ],
+ "inputs": {
+  "searches/TTS-0306/data/koi_inputs.csv": "de4d6e81831990db927e91181dca89429e55dacf1dafc3d89f1e9d72619e393b",
+  "searches/TTS-0307/data/raw_per_star.tar.gz": "f24204c44f11dd927e11cb94fadcfe0f34a3538f27b0ba8330864c50e36564ee",
+  "searches/TTS-0307/scripts/moonfit.py": "c1b613a859586817fc6b05f6b1dc64ef5e077dc37e067a94c261fe7bd240ec27",
+  "searches/TTS-0306/scripts/s01_star.py": "33de6932772d160ac0e4add658793b668905bc14260070c686ff6265d98ba15a"
+ },
+ "scripts": {
+  "acflook.py": "c54c18d3e04809eb02e73c11b626c228fbf67d9817d761df20d1f50ee53ddac7",
+  "devlook.py": "8bf608944a194031cd060774dd83827517fe35332f6818d47cc9dd4aa7013829",
+  "fetch_direct.py": "2cdb5c7c0beff47764af9a619471eaebb65df803999d9ee63929f5e7cff2fe5f",
+  "moonfit2.py": "ab08da26bf720a7aeb875faf2b9ac2f6c747d4b4efc2bddcadc1719b2c249d31",
+  "s01_star.py": "c18436305316603b527495d450098bd91ef1e3ba3851bfb2b6015c7697fd3c1b",
+  "s02_grade.py": "0dccba9331e23d80eed287369bc85df8faa2229b1b9e0e11a3be6fb76ebb119d",
+  "s03_explore.py": "bee22102f919025ec08fcbd9a8116eaa9cf37eada119b400860d67a70db4804d"
+ },
+ "sources": [
+  "archive.stsci.edu/missions/kepler/lightcurves (Kepler long-cadence PDCSAP, DR25 files)"
+ ],
+ "calibration": {},
+ "git_dirty": null,
+ "note": "Not in the repository: GitHub work paused 10 Dec 2026. No TTS number reserved yet."
+}

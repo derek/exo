@@ -1,0 +1,5 @@
+3a1acb8a50d11dc760e9ff7aed7859539203a6193203299e7e815712bc555de5  PLAN2.md
+3a264390db969ad863628da786240a41cc2e879b781c67ae8059e25a36298707  scripts/moonfit3.py
+6245e61a6325d1ac495c1c16c90e2b9ec76ef97a708e65c496b83980c3ea7ff1  scripts/s04_masked.py
+33edfbaa0bf9c8414a67beaabc788e1dcaa5cdd2a8e7caa7ebd74a48326749f2  data/neighbours_all.csv
+frozen and run started 2026-12-10 18:29 UTC (10:29 AM Pacific); plan time stamp corrected from 10:45 to 10:29 right after start

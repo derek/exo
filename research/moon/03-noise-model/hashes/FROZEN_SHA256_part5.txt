@@ -1,0 +1,7 @@
+6265779021967f189f87f90982cefbc782da33d83c6a6f36314d26290ab3e3fa  PLAN3.md
+8baaf5c976fd3a2a070a15e0cbcd56dd971da0ea86df94713359447be993d645  scripts/s06_realnull.py
+642d0c3b66252b9398eb22805ce142a65675f64a276ce8eafda6f0bd2615de62  scripts/s07_grade.py
+3a264390db969ad863628da786240a41cc2e879b781c67ae8059e25a36298707  scripts/moonfit3.py
+b3cb8fd31dbe37d8090e4d0e6571bdc313f5fd81e1bb491967ff26b3599d4388  modal/realnull_app.py
+4bc563bb06fcf06afb32499a201c7f7c7f1b8b0d7093e4f83d9c486c42839259  modal/stars.txt
+plan frozen before any run; scripts frozen after the 8-star pilot (no script changes were made because of the pilot), before the 47-star run: 2026-12-12 04:02 UTC

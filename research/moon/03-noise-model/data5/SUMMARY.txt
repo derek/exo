@@ -1,0 +1,33 @@
+stars with real-star nulls: 47; null cases R1 5640, R2 5640
+
+== null source C ==
+pooled cutoff 2.14 x star typical score; typical null score median 11.6; out-of-sample false alarms 58 of 5328 = 1.09% (0.84-1.40); five worst stars hold 32 of 58
+arm A (real star, nothing planted) fires on 18 of 46 measured: K00075.01, K00089.02, K00108.02, K00119.02, K00139.01, K00351.02, K00372.01, K01271.01, K01574.01, K01574.02, K01783.01, K01783.02, K03678.01, K03680.01, K03681.01, K03683.01, K03791.02, K04367.01
+
+== null source R1 ==
+pooled cutoff 2.45 x star typical score; typical null score median 16.9; out-of-sample false alarms 60 of 5036 = 1.19% (0.93-1.53); five worst stars hold 36 of 60
+arm A (real star, nothing planted) fires on 1 of 46 measured: K00108.02
+
+== null source R2 ==
+pooled cutoff 6.84 x star typical score; typical null score median 34.9; out-of-sample false alarms 83 of 5036 = 1.65% (1.33-2.04); five worst stars hold 75 of 83
+arm A (real star, nothing planted) fires on 0 of 46 measured: 
+
+== catch rates, R1: stars clean for both cutoffs (28), 0.25 Hill; then all stars clean for R1 alone (45) ==
+  paired C and R1, 28 stars, cutoff from C: r50 1.31, r90 >2.5 Re; 0.5 Re 2% (4/168) 0.75 Re 6% (10/168) 1 Re 17% (29/168) 1.2 Re 43% (60/138) 1.5 Re 71% (60/84) 1.8 Re 78% (28/36) 2 Re 17% (2/12) 2.5 Re 50% (3/6)
+  paired C and R1, 28 stars, cutoff from R1: r50 1.39, r90 >2.5 Re; 0.5 Re 0% (0/168) 0.75 Re 3% (5/168) 1 Re 11% (19/168) 1.2 Re 33% (45/138) 1.5 Re 64% (54/84) 1.8 Re 69% (25/36) 2 Re 8% (1/12) 2.5 Re 0% (0/6)
+  moons of 0.5-0.75 Re, all separations, cutoff from C: 37 of 1008 = 3.67% (2.67-5.02)
+  moons of 0.5-0.75 Re, all separations, cutoff from R1: 15 of 1008 = 1.49% (0.90-2.44)
+  clean for R1, 45 stars, cutoff from C: r50 1.03, r90 1.70 Re; 0.5 Re 39% (106/270) 0.75 Re 40% (108/270) 1 Re 48% (129/270) 1.2 Re 67% (156/234) 1.5 Re 86% (144/168) 1.8 Re 91% (82/90) 2 Re 76% (32/42) 2.5 Re 50% (3/6)
+  clean for R1, 45 stars, cutoff from R1: r50 1.46, r90 >2.5 Re; 0.5 Re 0% (0/270) 0.75 Re 4% (12/270) 1 Re 10% (27/270) 1.2 Re 28% (65/234) 1.5 Re 54% (91/168) 1.8 Re 67% (60/90) 2 Re 50% (21/42) 2.5 Re 0% (0/6)
+  moons of 0.5-0.75 Re, all separations, cutoff from C: 641 of 1620 = 39.57% (37.21-41.97)
+  moons of 0.5-0.75 Re, all separations, cutoff from R1: 34 of 1620 = 2.10% (1.51-2.92)
+
+== catch rates, R2: stars clean for both cutoffs (28), 0.25 Hill; then all stars clean for R2 alone (46) ==
+  paired C and R2, 28 stars, cutoff from C: r50 1.31, r90 >2.5 Re; 0.5 Re 2% (4/168) 0.75 Re 6% (10/168) 1 Re 17% (29/168) 1.2 Re 43% (60/138) 1.5 Re 71% (60/84) 1.8 Re 78% (28/36) 2 Re 17% (2/12) 2.5 Re 50% (3/6)
+  paired C and R2, 28 stars, cutoff from R2: r50 >2.5, r90 >2.5 Re; 0.5 Re 0% (0/168) 0.75 Re 0% (0/168) 1 Re 1% (1/168) 1.2 Re 2% (3/138) 1.5 Re 15% (13/84) 1.8 Re 19% (7/36) 2 Re 8% (1/12) 2.5 Re 0% (0/6)
+  moons of 0.5-0.75 Re, all separations, cutoff from C: 37 of 1008 = 3.67% (2.67-5.02)
+  moons of 0.5-0.75 Re, all separations, cutoff from R2: 0 of 1008 = 0.00% (0.00-0.38)
+  clean for R2, 46 stars, cutoff from C: r50 1.01, r90 1.70 Re; 0.5 Re 41% (112/276) 0.75 Re 41% (114/276) 1 Re 49% (135/276) 1.2 Re 68% (162/240) 1.5 Re 86% (144/168) 1.8 Re 91% (82/90) 2 Re 76% (32/42) 2.5 Re 50% (3/6)
+  clean for R2, 46 stars, cutoff from R2: r50 >2.5, r90 >2.5 Re; 0.5 Re 0% (0/276) 0.75 Re 0% (0/276) 1 Re 0% (1/276) 1.2 Re 2% (5/240) 1.5 Re 8% (14/168) 1.8 Re 14% (13/90) 2 Re 10% (4/42) 2.5 Re 0% (0/6)
+  moons of 0.5-0.75 Re, all separations, cutoff from C: 677 of 1656 = 40.88% (38.54-43.27)
+  moons of 0.5-0.75 Re, all separations, cutoff from R2: 0 of 1656 = 0.00% (0.00-0.23)

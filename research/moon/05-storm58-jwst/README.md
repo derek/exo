@@ -1,0 +1,12 @@
+> Folder note: this README is the verbatim write-up from 11 Dec 2026, kept as a record. Layout: `scripts/` holds the four scripts it names plus `dl.py`; `out/` holds only `candidates.png` and `search_res.json`. The raw JWST data and the per-segment photometry arrays (`seg*.npz`, `sources.npz`, 8 MB) were left out; `scripts/dl.py` and `scripts/extract.py` rebuild them from the public MAST archive (about 31 GB of downloads). Nothing here is a detection or a non-detection of the claimed moons; see the status line below.
+
+# STORM 58 (Vanderburg et al. 2026, ApJL 1013 L14, 10.3847/2041-8213/aec1da): can crude public-data photometry see the dips?
+
+Status 11 Dec 2026, 7 PM Pacific: **not detected with this method, and the method is too crude to say anything either way.**
+
+- Data: JWST GO 8155, visit 1 (`jw08155001001`), NIRCam short channel NRCB1 (F162M), rateints, segments 1-16 of 44 (MJD 60942.38-60942.65), public at MAST. ~31 GB, downloaded at ~9 MB/s (about 70 min). Disk was the limit (57 GB).
+- Target coordinates are not in the paper's visible text (STORM 58 is the paper's own name; GO 8155 lists only one fixed pointing, RA 83.8127 Dec -5.3896). So the object was searched for by its dip times (moon i BJD-2460000 942.9762, T14 1.42 h; moon ii 943.0829, 2.13 h), not by position.
+- Method: 1,280 sources detected on the first 5 integrations of segment 5; fixed-position aperture photometry (r=3 px, 7-11 px annulus), divided by the median of the 150 brightest clean stars; box matched filter at the published dip times with 0.05 d baselines. `scripts/extract.py`, `search.py`, `control.py`.
+- Result: no star stands out. The best star at moon i (SNR 11.8, star at pixel (965,365)) is below the best star at random control times (median 15, max 20); at moon ii the best star (11.7) is far below control times (median 32). Light curves (`out/candidates.png`) show step jumps of 1-2% at segment boundaries (a pointing or centroid shift between segment files) and slow drifts, the same size as the 1.7-6% dips.
+- Not done: moon iii (needs visit 2), long-wavelength band, PSF photometry and decorrelation (what the authors did), recentring apertures per segment, fake-moon planting (pointless until the photometry is clean).
+- To continue: per-segment centroiding with a larger aperture, decorrelation against centroid, background and PSF width; identify the object (catalogue match or the dip-timing search on clean light curves); then plant fake dips.

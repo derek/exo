@@ -1,0 +1,10 @@
+method,rule,false_alarms,n,pct,lo,hi,cut_all,worst_star_fa,stars_with_fa
+white_cat,pool,52,5328,0.98,0.75,1.28,4.92,19,13
+white_cat,star,119,5328,2.23,1.87,2.67,per star,7,46
+white_cat,pls,64,5328,1.2,0.94,1.53,2.56,8,20
+red_cat,pool,53,5328,0.99,0.76,1.3,9.66,16,8
+red_cat,star,141,5328,2.65,2.25,3.11,per star,9,46
+red_cat,pls,77,5328,1.45,1.16,1.8,3.39,13,16
+mask_cat,pool,57,5328,1.07,0.83,1.38,2.14,8,20
+mask_cat,star,139,5328,2.61,2.21,3.07,per star,10,46
+mask_cat,pls,66,5328,1.24,0.97,1.57,2.63,9,25

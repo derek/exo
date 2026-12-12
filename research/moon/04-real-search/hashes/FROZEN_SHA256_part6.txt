@@ -1,0 +1,10 @@
+1c2e0b3172badbaaa0ef860d629ffb32233493b00aa2b3914d3f34047ec6c17b  PLAN4.md
+4edd630022a18caff3cc3966516c1e8b7080ed8d187ec388e18076a6bf58e215  scripts/s08_fresh.py
+8baaf5c976fd3a2a070a15e0cbcd56dd971da0ea86df94713359447be993d645  stage/scripts/s06_realnull.py
+3a264390db969ad863628da786240a41cc2e879b781c67ae8059e25a36298707  stage/scripts/moonfit3.py
+3eec8f5f97ba5f3903a3d2d984d2046cadfb56630f444d900e9d58bdc267791f  modal/fresh_app.py
+6f53412bbbc00b50dd45968a6f91098bcb9d0aa47b9fa6b71d8de9e4759405ff  stars_fresh.txt
+e619c03f6f256652ca6b50e1e84ae36aab3344a72b160dbde0a1d8a39c497bf1  cumulative.csv
+0e2f11ef3beb5e2320022d9e8acf186bb751938bc2ddeeddb9962b998d044167  stage/neighbours_fresh.csv
+fc42550df4a37eb64b96cd36e0a2377622b44f63d388423af65e92e28b1bdc7a  stage/koi_inputs.csv
+plan and scripts frozen before the 77-star run: 2026-12-12 04:52:12 UTC; pilot: one star, 4 draws, local smoke test only (K01353.01)
